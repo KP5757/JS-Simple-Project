@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FocusTrack</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>FocusTrack - Study Timer</h2>
+
+    <input type="text" id="taskName" placeholder="Enter Task Name">
+
+    <div class="inputs">
+        <input type="number" id="hours" placeholder="HH" min="0">
+        <input type="number" id="minutes" placeholder="MM" min="0">
+        <input type="number" id="seconds" placeholder="SS" min="0">
+    </div>
+
+    <button id="addTask">Add Task</button>
+
+    <h3>Pending Tasks</h3>
+    <ul id="taskList"></ul>
+
+    <h3>Completed Tasks</h3>
+    <ul id="completedList"></ul>
+
+    <h3>Statistics</h3>
+    <p>Sessions: <span id="sessionCount">0</span></p>
+    <p>Total Minutes: <span id="totalMinutes">0</span></p>
+
+    <div id="timer">00h 00m 00s</div>
+    <audio id="alertSound" src=mixkit-classic-alarm-995.wav preload="auto"></audio>
+
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
